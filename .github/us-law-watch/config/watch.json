@@ -3,15 +3,15 @@
   "priority": [
     "united-states/federal/usc",
     "united-states/federal/cfr",
-    "united-states/supreme-court/caselaw",
-    "united-states/ca2/caselaw",
-    "united-states/ca2-district/caselaw",
+    "united-states/federal/supreme-court/caselaw",
+    "united-states/federal/ca2/caselaw",
+    "united-states/federal/ca2-district/caselaw",
     "united-states/connecticut/acts",
     "united-states/connecticut/caselaw",
-    "united-states/connecticut-appellate/caselaw",
-    "united-states/connecticut-other-courts/caselaw",
-    "united-states/california/statutes",
+    "united-states/connecticut/appellate/caselaw",
+    "united-states/connecticut/other-courts/caselaw",
+    "united-states/california/acts",
     "united-states/california/caselaw",
-    "united-states/california-appellate/caselaw"
+    "united-states/california/appellate/caselaw"
   ]
 }
